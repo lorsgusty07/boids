@@ -1,0 +1,3 @@
+/home/lorsgusty07/Documents/Universidad/6A_Grafica/lab/Laboratorio-10/build/CMakeFiles/lab10.dir
+/home/lorsgusty07/Documents/Universidad/6A_Grafica/lab/Laboratorio-10/build/CMakeFiles/edit_cache.dir
+/home/lorsgusty07/Documents/Universidad/6A_Grafica/lab/Laboratorio-10/build/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/lab10.dir/link.d CMakeFiles/lab10.dir/main.cpp.o CMakeFiles/lab10.dir/Boid.cpp.o -o lab10  /usr/lib/libGL.so /usr/lib/libGLU.so /usr/lib/libglut.so /usr/lib/libXmu.so /usr/lib/libXi.so
